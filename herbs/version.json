@@ -1,9 +1,9 @@
 {
-  "versionCode": 34,
-  "versionName": "2.14",
+  "versionCode": 35,
+  "versionName": "2.15",
   "apk": "Heilkraeuter.apk",
   "notes": {
-    "de": "Neu: Schwedenbitter-Rezept (Treben) mit Umschlag und Warnhinweisen.",
-    "en": "New: Swedish bitters recipe (Treben) with compress and warnings."
+    "de": "Neu: Giftpflanzen-Lexikon (☠ Giftig) mit Tierhinweisen und Kinder-Reiter mit Quiz. Wichtig: neue Signatur – bitte App einmalig deinstallieren und neu installieren",
+    "en": "New: poisonous plants encyclopedia (☠) with animal hints and kids' quiz. Important: new signing key – please uninstall and reinstall the app once"
   }
 }
