@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "versionName": "2.15",
+  "versionCode": 36,
+  "versionName": "2.16",
   "apk": "Heilkraeuter.apk",
   "notes": {
-    "de": "Neu: Giftpflanzen-Lexikon (☠ Giftig) mit Tierhinweisen und Kinder-Reiter mit Quiz. Wichtig: neue Signatur – bitte App einmalig deinstallieren und neu installieren",
-    "en": "New: poisonous plants encyclopedia (☠) with animal hints and kids' quiz. Important: new signing key – please uninstall and reinstall the app once"
+    "de": "Neu: Giftpflanzen zeigen nur noch, was jetzt wächst – mit Monatswahl und Warn-Banner; Zeiträume geprüft",
+    "en": "New: poisonous plants now show only what is active this month, with month picker and warning banner"
   }
 }
