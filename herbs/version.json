@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
-  "versionName": "2.16",
+  "versionCode": 37,
+  "versionName": "2.17",
   "apk": "Heilkraeuter.apk",
   "notes": {
-    "de": "Neu: Giftpflanzen zeigen nur noch, was jetzt wächst – mit Monatswahl und Warn-Banner; Zeiträume geprüft",
-    "en": "New: poisonous plants now show only what is active this month, with month picker and warning banner"
+    "de": "Neu: Bei jeder Giftpflanze steht jetzt, was für Menschen gefährlich ist und worauf man achten muss (auch Berührung). Neue Stufe „kaum gefährlich“; Angaben geprüft",
+    "en": "New: every poisonous plant now states what is dangerous for people and what to watch for (including touch). New level “hardly dangerous”; information checked"
   }
 }
