@@ -10,6 +10,7 @@
 | Ordner | App | APK |
 |---|---|---|
 | `herbs/` | Heilkräuter (de.tobit.heilkraeuter) | `Heilkraeuter.apk` |
+| `dino/` | Dino-Nuggets (de.tobiassteuer.dinonuggets) | `Dino-Nuggets.apk` |
 
 ## Neue Version veröffentlichen (Herbs)
 1. `versionCode`/`versionName` in `android/app/build.gradle` und `www/version.js` erhöhen, APK bauen → `Final/Heilkraeuter.apk`.
