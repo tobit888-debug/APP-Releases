@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
+  "versionCode": 4,
+  "versionName": "1.2.1",
   "apk": "Dino-Nuggets.apk",
   "notes": {
-    "de": "Neu: die Dino-Arena! Lass deine Dinos gegen wilde Dinos antreten, teile deine Blitze gut ein und hol dir vier Pokale. Das Nest findest du jetzt im Gehege."
+    "de": "Die Safari ist repariert: Wenn die Pfeile alle sind, geht es gleich nach Hause. Außerdem hast du jetzt mehr Pfeile dabei."
   }
 }
